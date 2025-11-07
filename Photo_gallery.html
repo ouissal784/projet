@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie Photo Accessible</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+
+<body onload="initializeGallery()">
+    <div class="container">
+        <h1>Ma Galerie Photo Accessible</h1>
+
+        <div id="image">
+            Survolez une image ci-dessous pour l'afficher 
+        </div>
+
+        <div class="gallery">
+            <img class="preview" src="image1.jpg" alt="image"
+                onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" tabindex="0">
+
+            <img class="preview" src="image2.jpg" alt="image"
+                onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" tabindex="0">
+
+            <img class="preview" src="image3.jpg" alt="image"
+                onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" tabindex="0">
+
+            <img class="preview" src="image4.jpg" alt="image"
+                onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" tabindex="0">
+
+           
+    
+                
+        
+        </div>
+    </div>
+
+    <script src="ProjectJ.js"></script>
+</body>
+
+</html>
